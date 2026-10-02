@@ -6,7 +6,7 @@
 
 ### Problem Statement
 
-<!-- Write the problem statement here -->
+<!-- The aim of this project is to design and develop a low-cost automatic bubble blowing machine that can produce bubbles continuously with minimum human effort. The system will use a simple electronic and mechanical setup to blow air through a soap solution and generate bubbles. The main focus is to make the prototype affordable, easy to build, and suitable for student-level implementation while demonstrating basic concepts of electronics, airflow, and automation. -->
 
 
 ---
