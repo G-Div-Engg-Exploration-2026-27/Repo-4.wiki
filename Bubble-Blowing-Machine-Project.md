@@ -24,34 +24,34 @@ There is a need for a simple and low-cost automatic bubble blowing machine that 
 
 ### Questions & Answers
 
-### Q1. What is the main purpose of the project?
+Q1. What is the main purpose of the project?
 **Answer:** To develop a low-cost machine that can automatically produce bubbles with minimum manual effort.
 
-### Q2. Why is an automatic bubble machine needed?
+Q2. Why is an automatic bubble machine needed?
 **Answer:** Manual bubble blowing requires continuous effort and does not produce bubbles consistently. Automation can make the process easier.
 
-### Q3. How does the machine work?
+Q3. How does the machine work?
 **Answer:** A small motor or fan produces airflow, which passes through a simple bubble-making mechanism dipped in soap solution to form bubbles.
 
-### Q4. Why is the prototype designed to be low-cost?
+Q4. Why is the prototype designed to be low-cost?
 **Answer:** The project is intended for student-level learning and demonstration, so easily available and inexpensive components are used.
 
-### Q5. What are the main components required?
+Q5. What are the main components required?
 **Answer:** A small DC motor/fan, battery or power supply, switch, wires, soap solution, and a simple bubble-forming mechanism.
 
-### Q6. What is the role of the motor/fan?
+Q6. What is the role of the motor/fan?
 **Answer:** It generates the airflow required to form and blow the bubbles.
 
-### Q7. Can the machine produce bubbles continuously?
+Q7. Can the machine produce bubbles continuously?
 **Answer:** Yes, as long as the bubble mechanism remains supplied with soap solution and the motor is running.
 
-### Q8. What concepts are demonstrated by this project?
+Q8. What concepts are demonstrated by this project?
 **Answer:** Basic electronics, motor control, airflow, mechanical movement, and simple automation.
 
-### Q9. What is the main advantage of this prototype?
+Q9. What is the main advantage of this prototype?
 **Answer:** It is inexpensive, simple to assemble, easy to operate, and suitable for student demonstration.
 
-### Q10. What are the limitations of the prototype?
+Q10. What are the limitations of the prototype?
 **Answer:** The bubble size and production rate may not always be uniform, and the machine may require frequent refilling of the soap solution.
 
 
