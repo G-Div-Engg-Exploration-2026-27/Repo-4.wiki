@@ -107,21 +107,21 @@ A basic survey was conducted to understand the need for an automatic bubble blow
 
 ### Client Objectives
 
-1. Develop a **simple and affordable automatic bubble blowing machine**.
+- Develop a **simple and affordable automatic bubble blowing machine**.
 
-2. Reduce the need for continuous manual bubble blowing.
+- Reduce the need for continuous manual bubble blowing.
 
-3. Achieve **continuous and reasonably consistent bubble production**.
+- Achieve **continuous and reasonably consistent bubble production**.
 
-4. Use **low-cost and easily available components** to keep the prototype within budget.
+- Use **low-cost and easily available components** to keep the prototype within budget.
 
-5. Make the machine **easy to operate and maintain**.
+- Make the machine **easy to operate and maintain**.
 
-6. Keep the prototype **compact and portable** for easy demonstration and use.
+- Keep the prototype **compact and portable** for easy demonstration and use.
 
-7. Ensure the machine operates with **low power consumption**.
+- Ensure the machine operates with **low power consumption**.
 
-8. Provide a basic automated solution that can be **easily modified or improved in the future**.
+- Provide a basic automated solution that can be **easily modified or improved in the future**.
 
 
 ---
@@ -134,19 +134,19 @@ Manual bubble blowing requires continuous human effort and may not produce bubbl
 
 ### Objective
 
-1. To design and develop a **low-cost automatic bubble blowing machine**.
+- To design and develop a **low-cost automatic bubble blowing machine**.
 
-2. To reduce the manual effort required for blowing bubbles.
+- To reduce the manual effort required for blowing bubbles.
 
-3. To generate a continuous airflow using a **small DC motor or fan**.
+- To generate a continuous airflow using a **small DC motor or fan**.
 
-4. To develop a simple mechanism for forming bubbles using a **bubble ring or wheel**.
+- To develop a simple mechanism for forming bubbles using a **bubble ring or wheel**.
 
-5. To use easily available and affordable electronic and mechanical components.
+- To use easily available and affordable electronic and mechanical components.
 
-6. To design a simple **On/Off control system** for operating the machine.
+- To design a simple **On/Off control system** for operating the machine.
 
-7. To maintain low power consumption and make the prototype suitable for battery operation.
+- To maintain low power consumption and make the prototype suitable for battery operation.
 
 ---
 
@@ -154,21 +154,21 @@ Manual bubble blowing requires continuous human effort and may not produce bubbl
 
 ### Client Constraints
 
-1. The machine should be developed within a **limited budget** using low-cost components.
+- The machine should be developed within a **limited budget** using low-cost components.
 
-2. The prototype should use **easily available electronic and mechanical components**.
+- The prototype should use **easily available electronic and mechanical components**.
 
-3. The machine should have a **simple operating mechanism** and should not require complex controls.
+- The machine should have a **simple operating mechanism** and should not require complex controls.
 
-4. The system should have **low power consumption** and preferably support battery operation.
+- The system should have **low power consumption** and preferably support battery operation.
 
-5. The prototype should be **compact and lightweight** for easy handling and demonstration.
+- The prototype should be **compact and lightweight** for easy handling and demonstration.
 
-6. The design should require **minimum maintenance** and be easy to assemble.
+- The design should require **minimum maintenance** and be easy to assemble.
 
-7. The machine should provide **reasonably consistent bubble production**, but perfect uniformity is not required for the prototype.
+- The machine should provide **reasonably consistent bubble production**, but perfect uniformity is not required for the prototype.
 
-8. The design should be **simple enough to modify or upgrade** in the future.
+- The design should be **simple enough to modify or upgrade** in the future.
 
 
 ---
