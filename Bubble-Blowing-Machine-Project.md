@@ -287,7 +287,7 @@ Manual bubble blowing requires continuous human effort and may not produce bubbl
 
 ---
 
-## 3. Establish Means
+## 13. Establish Means
 
 | Sl. No. | Means |
 |---:|---|
