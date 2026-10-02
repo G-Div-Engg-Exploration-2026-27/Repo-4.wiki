@@ -1,4 +1,4 @@
-# Project Documentation
+# Bubble Blowing Machine Documentation
 
 ---
 
@@ -6,7 +6,7 @@
 
 ### Problem Statement
 
-<!-- The aim of this project is to design and develop a low-cost automatic bubble blowing machine that can produce bubbles continuously with minimum human effort. The system will use a simple electronic and mechanical setup to blow air through a soap solution and generate bubbles. The main focus is to make the prototype affordable, easy to build, and suitable for student-level implementation while demonstrating basic concepts of electronics, airflow, and automation. -->
+ The aim of this project is to design and develop a low-cost automatic bubble blowing machine that can produce bubbles continuously with minimum human effort. The system will use a simple electronic and mechanical setup to blow air through a soap solution and generate bubbles. The main focus is to make the prototype affordable, easy to build, and suitable for student-level implementation while demonstrating basic concepts of electronics, airflow, and automation. 
 
 
 ---
@@ -15,33 +15,90 @@
 
 ### Need Statement
 
-<!-- Write the need statement here -->
+There is a need for a simple and low-cost automatic bubble blowing machine that can reduce manual effort and produce bubbles continuously. The project aims to provide an easy-to-build solution using basic electronic and mechanical components, making it suitable for students to understand and apply concepts of automation, motor control, and airflow.
 
 
 ---
 
 ## 3. Q&A
 
-### Questions
+### Questions & Answers
 
-<!-- Add questions here -->
+### Q1. What is the main purpose of the project?
+**Answer:** To develop a low-cost machine that can automatically produce bubbles with minimum manual effort.
 
-### Answers
+### Q2. Why is an automatic bubble machine needed?
+**Answer:** Manual bubble blowing requires continuous effort and does not produce bubbles consistently. Automation can make the process easier.
 
-<!-- Add answers here -->
+### Q3. How does the machine work?
+**Answer:** A small motor or fan produces airflow, which passes through a simple bubble-making mechanism dipped in soap solution to form bubbles.
+
+### Q4. Why is the prototype designed to be low-cost?
+**Answer:** The project is intended for student-level learning and demonstration, so easily available and inexpensive components are used.
+
+### Q5. What are the main components required?
+**Answer:** A small DC motor/fan, battery or power supply, switch, wires, soap solution, and a simple bubble-forming mechanism.
+
+### Q6. What is the role of the motor/fan?
+**Answer:** It generates the airflow required to form and blow the bubbles.
+
+### Q7. Can the machine produce bubbles continuously?
+**Answer:** Yes, as long as the bubble mechanism remains supplied with soap solution and the motor is running.
+
+### Q8. What concepts are demonstrated by this project?
+**Answer:** Basic electronics, motor control, airflow, mechanical movement, and simple automation.
+
+### Q9. What is the main advantage of this prototype?
+**Answer:** It is inexpensive, simple to assemble, easy to operate, and suitable for student demonstration.
+
+### Q10. What are the limitations of the prototype?
+**Answer:** The bubble size and production rate may not always be uniform, and the machine may require frequent refilling of the soap solution.
 
 
 ---
 
 ## 4. Basic Survey and Requirements
 
-### Survey
+## Survey
 
-<!-- Add survey details here -->
+### Basic Survey
 
-### Requirements
+A basic survey was conducted to understand the need for an automatic bubble blowing machine and the expectations from a low-cost prototype. From the survey, it was observed that manual bubble blowing requires effort and produces bubbles at an inconsistent rate. Most users preferred a simple automatic system that is easy to operate, portable, and affordable. The survey also showed that continuous bubble production and low power consumption are useful features for a small prototype.
 
-<!-- Add requirements here -->
+## Requirements
+
+### Hardware Requirements
+
+- Small DC Motor / Mini Fan
+- Battery or DC Power Supply
+- On/Off Switch
+- Connecting Wires
+- Bubble Ring / Bubble Wheel
+- Small Container for Soap Solution
+- Simple Frame or Supporting Structure
+- Soap Solution
+
+### Software Requirements
+
+- No complex software is required for the basic prototype.
+- Basic circuit testing and simulation can be done using tools such as **Tinkercad** if required.
+
+### Functional Requirements
+
+- The system should generate sufficient airflow to produce bubbles.
+- The bubble-making mechanism should come in contact with the soap solution.
+- The machine should operate using a simple On/Off switch.
+- The system should be able to produce bubbles continuously for a reasonable period.
+- The prototype should use low-cost and easily available components.
+
+### Non-Functional Requirements
+
+- The prototype should be simple and easy to operate.
+- It should be lightweight and portable.
+- It should have low power consumption.
+- The design should be safe for student-level demonstration.
+- The overall construction and components should be affordable.
+
 
 
 ---
@@ -50,21 +107,46 @@
 
 ### Client Objectives
 
-<!-- Describe the client's objectives here -->
+1. Develop a **simple and affordable automatic bubble blowing machine**.
+
+2. Reduce the need for continuous manual bubble blowing.
+
+3. Achieve **continuous and reasonably consistent bubble production**.
+
+4. Use **low-cost and easily available components** to keep the prototype within budget.
+
+5. Make the machine **easy to operate and maintain**.
+
+6. Keep the prototype **compact and portable** for easy demonstration and use.
+
+7. Ensure the machine operates with **low power consumption**.
+
+8. Provide a basic automated solution that can be **easily modified or improved in the future**.
 
 
 ---
 
 ## 6. Problem Definition – Version 1.1
 
-### Objective
-
-<!-- Write Version 1.1 objectives here -->
-
 ### Problem Definition
 
-<!-- Write the problem definition here -->
+Manual bubble blowing requires continuous human effort and may not produce bubbles consistently. Therefore, there is a need for a **simple and low-cost automatic bubble blowing machine** that can generate airflow and produce bubbles with minimum manual intervention. The proposed system will use basic electronic and mechanical components to create an affordable, portable, and easy-to-operate prototype suitable for student-level implementation.
 
+### Objective
+
+1. To design and develop a **low-cost automatic bubble blowing machine**.
+
+2. To reduce the manual effort required for blowing bubbles.
+
+3. To generate a continuous airflow using a **small DC motor or fan**.
+
+4. To develop a simple mechanism for forming bubbles using a **bubble ring or wheel**.
+
+5. To use easily available and affordable electronic and mechanical components.
+
+6. To design a simple **On/Off control system** for operating the machine.
+
+7. To maintain low power consumption and make the prototype suitable for battery operation.
 
 ---
 
@@ -72,55 +154,94 @@
 
 ### Client Constraints
 
-<!-- List the constraints here -->
+1. The machine should be developed within a **limited budget** using low-cost components.
+
+2. The prototype should use **easily available electronic and mechanical components**.
+
+3. The machine should have a **simple operating mechanism** and should not require complex controls.
+
+4. The system should have **low power consumption** and preferably support battery operation.
+
+5. The prototype should be **compact and lightweight** for easy handling and demonstration.
+
+6. The design should require **minimum maintenance** and be easy to assemble.
+
+7. The machine should provide **reasonably consistent bubble production**, but perfect uniformity is not required for the prototype.
+
+8. The design should be **simple enough to modify or upgrade** in the future.
 
 
 ---
 
 ## 8. Problem Definition – Version 1.2
 
-### Objective
+### Problem Definition
 
-<!-- Write Version 1.2 objectives here -->
+Manual bubble blowing requires continuous human effort and may not produce bubbles consistently. The aim of this project is to develop a **low-cost automatic bubble blowing machine** that can generate sufficient airflow and produce bubbles with minimum manual intervention. The system should use simple and easily available electronic and mechanical components while keeping the design compact, portable, and easy to operate.
+
+
+### Objectives
+
+- To design and develop a **low-cost automatic bubble blowing machine**.
+- To reduce the manual effort required for blowing bubbles.
+- To generate sufficient airflow using a **small DC motor or fan**.
+- To develop a simple mechanism for forming bubbles using a **bubble ring or wheel**.
+- To use easily available and affordable electronic and mechanical components.
+- To implement a simple **On/Off control system**.
+- To maintain low power consumption and support **battery operation**.
+- To test the prototype and observe its bubble production and overall performance.
 
 ### Constraints
 
-<!-- Describe the constraints here -->
-
-### Problem Definition
-
-<!-- Write the updated problem definition here -->
-
-
+- The machine should be developed within a **limited budget**.
+- Components should be **easily available and affordable**.
+- The design should be **simple and easy to operate**.
+- The system should have **low power consumption**.
+- The prototype should be **compact and lightweight**.
+- The machine should require **minimum maintenance**.
+- The bubble production should be reasonably consistent.
+- The prototype should be easy to **modify or upgrade** in the future.
 ---
 
-## 9. Establish Functions
-
-### Functions
-
-<!-- Define the functions required by the system -->
-
-
----
-
-## 10. Prepare List of Components
+## 9. Prepare List of Components
 
 ### Components
 
-<!-- List all required components here -->
+### Electronic Components
 
+| Component | Quantity | Purpose |
+|---|---:|---|
+| Small DC Motor / Mini Fan | 1 | Generates airflow |
+| Battery (3V–6V) | 1 | Powers the circuit |
+| On/Off Switch | 1 | Controls the machine |
+| Connecting Wires | As required | Makes electrical connections |
+| Battery Holder | 1 | Holds the battery securely |
+
+### Mechanical Components
+
+| Component | Quantity | Purpose |
+|---|---:|---|
+| Bubble Ring / Bubble Wheel | 1 | Forms the soap film |
+| Small Plastic Container | 1 | Holds the soap solution |
+| Small Plastic Sheet/Cardboard | As required | Used to make the frame |
+| Rubber Bands / Zip Ties | As required | Holds components together |
+| Glue / Double-Sided Tape | As required | Fixes components to the frame |
+
+### Consumable
+
+| Component | Quantity | Purpose |
+|---|---:|---|
+| Soap/Bubble Solution | As required | Used to form bubbles |
+
+### Optional Components
+
+- Small **DC motor speed controller** – for adjusting airflow.
+- **LED** – to indicate when the machine is ON.
+- **Resistor** – required if an LED is added.
 
 ---
 
-## 11. Problem Definitions
-
-### Problem Definition
-
-<!-- Add detailed problem definitions here -->
-
-
----
-## 1. Functions
+## 10. Establish Functions
 
 | Sl. No. | Function |
 |---:|---|
@@ -133,7 +254,7 @@
 
 ---
 
-## 2. Sub-Functions
+## 12. Establish Sub-Functions
 
 | Sl. No. | Sub-Function |
 |---:|---|
@@ -166,7 +287,7 @@
 
 ---
 
-## 3. Means
+## 3. Establish Means
 
 | Sl. No. | Means |
 |---:|---|
@@ -174,24 +295,16 @@
 | 2 | Convert power to required voltage → Voltage Regulator, Buck Converter, DC-DC Converter, Power Module |
 | 3 | Control power supply → ON/OFF Switch, Push Button, Toggle Switch, Relay |
 | 4 | Protect electrical system → Fuse, Circuit Breaker, Overcurrent Protection, Thermal Protection |
-| 5 | Indicate power status → LED, LCD Display, Buzzer, Status Light |
-| 6 | Store bubble solution → Plastic Tank, Reservoir, Bottle, Sealed Container |
-| 7 | Deliver solution to bubble mechanism → Pump, Tube, Gravity Feed, Wick System |
-| 8 | Control solution flow → Flow-Control Valve, Solenoid Valve, Pump Control, Restrictor |
-| 9 | Prevent solution leakage → O-Ring, Rubber Seal, Gasket, Threaded Cap |
-| 10 | Maintain solution quality → Covered Tank, Sealed Tank, Removable Tank, Easy-Clean Tank |
-| 11 | Produce airflow → DC Fan, Centrifugal Blower, Axial Fan, Air Pump |
-| 12 | Control airflow → PWM Controller, Speed Controller, Variable-Speed Motor, Air Regulator |
-| 13 | Direct airflow → Air Duct, Nozzle, Flexible Hose, Air Channel |
-| 14 | Filter incoming air → Foam Filter, Mesh Filter, Dust Filter, Washable Filter |
-| 15 | Reduce airflow noise → Foam Insulation, Muffler, Rubber Mount, Enclosure |
-| 16 | Create soap film → Bubble Ring, Bubble Wheel, Bubble Wand, Circular Nozzle |
-| 17 | Dip bubble ring into solution → Rotating Mechanism, Motor Wheel, Servo, Crank |
-| 18 | Maintain soap film → Controlled Dipping Depth, Adjustable Ring, Constant Solution Level |
-| 19 | Produce bubbles → Airflow, Air Nozzle, Fan, Blower |
-| 20 | Control bubble size → Adjustable Airflow, Fan Speed, Ring Size, Adjustable Nozzle |
-| 21 | Start and stop machine → Push Button, Toggle Switch, Touch Button, Remote |
-| 22 | Control operating speed → PWM, Potentiometer, Microcontroller, Speed Controller |
-| 23 | Automate operation → Arduino, ESP32, Timer Circuit, Microcontroller |
+| 5 | Store bubble solution → Plastic Tank, Reservoir, Bottle, Sealed Container |
+| 6 | Control solution flow → Flow-Control Valve, Solenoid Valve, Pump Control, Restrictor |
+| 7 | Prevent solution leakage → O-Ring, Rubber Seal, Gasket, Threaded Cap |
+| 8 | Maintain solution quality → Covered Tank, Sealed Tank, Removable Tank, Easy-Clean Tank |
+| 9 | Produce airflow → DC Fan, Centrifugal Blower, Axial Fan, Air Pump |
+| 10 | Control airflow → PWM Controller, Speed Controller, Variable-Speed Motor, Air Regulator |
+| 11 | Direct airflow → Air Duct, Nozzle, Flexible Hose, Air Channel |
+| 12 | Create soap film → Bubble Ring, Bubble Wheel, Bubble Wand, Circular Nozzle |
+| 13 | Dip bubble ring into solution → Rotating Mechanism, Motor Wheel, Servo, Crank |
+| 14 | Produce bubbles → Airflow, Air Nozzle, Fan |
+| 15 | Start and stop machine → Push Button, Toggle Switch, Touch Button, Remote |
 
 ---
