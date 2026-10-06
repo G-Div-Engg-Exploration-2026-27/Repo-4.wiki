@@ -289,22 +289,8 @@ Manual bubble blowing requires continuous human effort and may not produce bubbl
 
 ## 13. Establish Means
 
-| Sl. No. | Function | Means 1 | Means 2 | Means 3 | Means 4 |
-|---:|---|---|---|---|---|
-| 1 | Receive electrical power | AC Adapter | Battery | USB Supply | DC Supply | 
-| 2 | Convert power to required voltage | Voltage Regulator | Buck Converter | DC-DC Converter | Power Module | 
-| 3 | Control power supply | ON/OFF Switch | Push Button | Toggle Switch | Relay | 
-| 4 | Protect electrical system | Fuse | Circuit Breaker | Overcurrent Protection | Thermal Protection | 
-| 5 | Store bubble solution | Plastic Tank | Reservoir | Bottle | Sealed Container | 
-| 6 | Control solution flow | Flow-Control Valve | Solenoid Valve | Pump Control | Restrictor | 
-| 7 | Prevent solution leakage | O-Ring | Rubber Seal | Gasket | Threaded Cap | 
-| 8 | Maintain solution quality | Covered Tank | Sealed Tank | Removable Tank | Easy-Clean Tank | 
-| 9 | Produce airflow | DC Fan | Centrifugal Blower | Axial Fan | Air Pump | 
-| 10 | Control airflow | PWM Controller | Speed Controller | Variable-Speed Motor | Air Regulator | 
-| 11 | Direct airflow | Air Duct | Nozzle | Flexible Hose | Air Channel | 
-| 12 | Create soap film | Bubble Ring | Bubble Wheel | Bubble Wand | Circular Nozzle | 
-| 13 | Dip bubble ring into solution | Rotating Mechanism | Motor Wheel | Servo | Crank | 
-| 14 | Produce bubbles | Airflow | Air Nozzle | Fan | — | 
-| 15 | Start and stop machine | Push Button | Toggle Switch | Touch Button | Remote | 
+The following table presents the different means considered for each function of the automatic bubble-blowing machine.
 
+<img width="1536" height="1024" alt="establish-means" src="https://github.com/user-attachments/assets/8dbe2145-2939-49b2-bb67-dbdf43b77909" />
+# Bubble Blowing Machine Documentation
 ---
